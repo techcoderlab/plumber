@@ -1,3 +1,7 @@
+/* ─────────────────────────────────────────────────────
+ * Module   : flowfix-plumber-styles
+ * ───────────────────────────────────────────────────── */
+
 /* ==========================================================================
    FlowFix Plumbing — Landing Page Styles
    Glassmorphism · Palette: #0F766E primary · #CCFBF1 secondary · #FF5A36 accent
@@ -8,6 +12,15 @@ html {
     scroll-behavior: smooth;
     scroll-padding-top: 5.5rem;
     background-color: #EAF7F5;
+    overflow-x: hidden;
+    max-width: 100%;
+}
+
+body {
+    overflow-x: hidden;
+    max-width: 100%;
+    width: 100%;
+    position: relative;
 }
 
 /* Headings use Space Grotesk; body defaults to Plus Jakarta Sans via Tailwind */
